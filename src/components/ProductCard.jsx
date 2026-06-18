@@ -1,10 +1,9 @@
 import { Link } from 'react-router-dom'
 import { useState } from 'react'
 
-// When you're ready:
-// 1. Create src/assets/assets.js and import your images there
-// 2. Pass the imported image as the `image` prop from Shop/BestSellers data
-// 3. Replace the placeholder <div> below with: <img src={image} alt={name} className="w-full h-full object-cover ..." />
+// Image comes from src/assets/assets.js — passed in as `product.image` from
+// the data arrays in Shop.jsx / BestSellers.jsx (e.g. image: assets.bpMachine).
+// If a product has no matching image yet, the placeholder below shows instead.
 
 export default function ProductCard({ product }) {
   const [wishlist, setWishlist] = useState(false)
