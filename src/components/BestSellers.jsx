@@ -1,6 +1,8 @@
 import { useState, useRef, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import ProductCard from './ProductCard'
+import { assets } from '../assets/asset'
+
 
 // ─────────────────────────────────────────────────────────────────────────────
 // VISIBLE_COLS = how many product cards show at once in the slider
@@ -11,14 +13,14 @@ const VISIBLE_COLS = 4
 const tabs = ['All', 'BP Monitors', 'Diagnostic', 'Sugar Monitors', 'Physio Equipment', 'First Aid']
 
 const products = [
-  { name: 'Digital BP Monitor (Upper Arm)', price: 1299, originalPrice: 1999, rating: 4.8, reviews: 892,  category: 'BP Monitors',     badge: 'Bestseller' },
-  { name: 'Stethoscope Classic II',         price: 1499, originalPrice: 2199, rating: 4.9, reviews: 678,  category: 'Diagnostic',       badge: 'Top Rated'  },
-  { name: 'Glucometer Blood Sugar Kit',     price: 699,  originalPrice: 1099, rating: 4.7, reviews: 1204, category: 'Sugar Monitors',   badge: 'Bestseller' },
-  { name: 'Fingertip Pulse Oximeter',       price: 599,  originalPrice: 999,  rating: 4.8, reviews: 1567, category: 'Diagnostic',       badge: 'Popular'    },
-  { name: 'Digital Thermometer Fast Read',  price: 249,  originalPrice: 399,  rating: 4.7, reviews: 3102, category: 'Diagnostic',       badge: 'Bestseller' },
-  { name: 'First Aid Kit Complete Box',     price: 599,  originalPrice: 899,  rating: 4.8, reviews: 2341, category: 'First Aid',        badge: 'Essential'  },
-  { name: 'Dual Channel TENS Machine',      price: 2499, originalPrice: 4999, rating: 4.8, reviews: 342,  category: 'Physio Equipment', badge: 'Bestseller' },
-  { name: 'Nebulizer Compressor Machine',   price: 1899, originalPrice: 2999, rating: 4.7, reviews: 743,  category: 'Diagnostic'                            },
+  { name: 'Digital BP Monitor (Upper Arm)', price: 1299, originalPrice: 1999, rating: 4.8, reviews: 892,  category: 'BP Monitors',     badge: 'Bestseller' ,image:assets.bpMachine },
+  { name: 'Stethoscope Classic II',         price: 1499, originalPrice: 2199, rating: 4.9, reviews: 678,  category: 'Diagnostic',       badge: 'Top Rated' ,image:assets.stethoscopeClassic },
+  { name: 'Glucometer Blood Sugar Kit',     price: 699,  originalPrice: 1099, rating: 4.7, reviews: 1204, category: 'Sugar Monitors',   badge: 'Bestseller',image:assets.glucoseTestStrips },
+  { name: 'Fingertip Pulse Oximeter',       price: 599,  originalPrice: 999,  rating: 4.8, reviews: 1567, category: 'Diagnostic',       badge: 'Popular'   ,image:assets.pulseOximeter },
+  { name: 'Digital Thermometer Fast Read',  price: 249,  originalPrice: 399,  rating: 4.7, reviews: 3102, category: 'Diagnostic',       badge: 'Bestseller' ,image:assets.digitalThermo},
+  //{ name: 'First Aid Kit Complete Box',     price: 599,  originalPrice: 899,  rating: 4.8, reviews: 2341, category: 'First Aid',        badge: 'Essential'  ,image:assets.},
+  { name: 'Dual Channel TENS Machine',      price: 2499, originalPrice: 4999, rating: 4.8, reviews: 342,  category: 'Physio Equipment', badge: 'Bestseller' ,image:assets.dualChannelTens},
+  { name: 'Nebulizer Compressor Machine',   price: 1899, originalPrice: 2999, rating: 4.7, reviews: 743,  category: 'Diagnostic'                           ,image:assets.nebulizer },
 ]
 
 // ── Popup: shows ALL filtered products in a scrollable grid ──────────────────
@@ -207,11 +209,14 @@ export default function BestSellers() {
               ) : (
                 filtered.map((product, i) => (
                   <div
-                    key={i}
-                    data-card
-                    className="shrink-0 snap-start"
-                    style={{ width: `calc((100% - ${(VISIBLE_COLS - 1) * 16}px) / ${VISIBLE_COLS})` }}
-                  >
+  key={i}
+  data-card
+  className="shrink-0 snap-start
+             w-[70%]
+             sm:w-[48%]
+             md:w-[32%]
+             lg:w-[24%]"
+>
                     <ProductCard product={product} />
                   </div>
                 ))

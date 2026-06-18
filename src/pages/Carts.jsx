@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { assets } from '../assets/asset'
 
 const initialItems = [
   {
@@ -9,6 +10,7 @@ const initialItems = [
     price: 1299,
     originalPrice: 1999,
     qty: 1,
+    image:assets.bpMachine,
   },
   {
     id: 2,
@@ -17,6 +19,7 @@ const initialItems = [
     price: 699,
     originalPrice: 1099,
     qty: 1,
+    image:assets.glucometer,
   },
   {
     id: 3,
@@ -25,6 +28,7 @@ const initialItems = [
     price: 599,
     originalPrice: 999,
     qty: 2,
+    image:assets.pulseOximeter,
   },
 ]
 

@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { NavLink, Link } from 'react-router-dom'
+import  {assets}  from '../assets/asset'
 
 const navLinks = [
   { to: '/', label: 'Home' },
@@ -29,16 +30,19 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 flex items-center justify-between">
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-2 group">
-          <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-500 to-sky-600 flex items-center justify-center shadow-md shadow-cyan-200 group-hover:scale-105 transition-transform duration-200">
-            <svg className="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
-            </svg>
-          </div>
-          <span className="text-xl font-bold text-slate-800" style={{ fontFamily: 'Outfit, sans-serif' }}>
-            First<span className="text-cyan-500">Pharma</span>
-          </span>
-        </Link>
+        <Link to="/" className="flex gap-1 items-center group">
+
+  <img
+    src={assets.pharmaLogo}
+    alt="FirstPharma Logo"
+    className="w-10 h-10 object-contain group-hover:scale-105 transition-transform duration-200"
+  />
+
+  <span className="text-xl font-bold text-slate-800" style={{ fontFamily: 'Outfit, sans-serif' }}>
+    First<span className="text-cyan-500">Pharma</span>
+  </span>
+
+</Link>
 
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-1">

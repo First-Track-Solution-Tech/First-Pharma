@@ -1,13 +1,7 @@
 import { Link } from 'react-router-dom'
 
 const links = {
-  Shop: [
-    { label: 'TENS & EMS Units', to: '/shop' },
-    { label: 'Resistance Bands', to: '/shop' },
-    { label: 'Orthopedic Supports', to: '/shop' },
-    { label: 'Massage Tools', to: '/shop' },
-    { label: 'Hot & Cold Therapy', to: '/shop' },
-  ],
+  
   Company: [
     { label: 'About Us', to: '/about' },
     { label: 'Blog', to: '/blog' },

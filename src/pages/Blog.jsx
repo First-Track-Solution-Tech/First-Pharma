@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { assets } from '../assets/asset'
 
 const posts = [
   {
@@ -11,6 +12,7 @@ const posts = [
     date: 'May 18, 2025',
     readTime: '5 min read',
     featured: true,
+    image:assets.wristBpAuto,
   },
   {
     id: 2,
@@ -21,6 +23,7 @@ const posts = [
     date: 'May 10, 2025',
     readTime: '7 min read',
     featured: false,
+    image:assets.glucometer,
   },
   {
     id: 3,
@@ -31,6 +34,7 @@ const posts = [
     date: 'Apr 29, 2025',
     readTime: '4 min read',
     featured: false,
+    image:assets.pulseOximeter,
   },
   {
     id: 4,
@@ -41,6 +45,7 @@ const posts = [
     date: 'Apr 15, 2025',
     readTime: '6 min read',
     featured: false,
+    image:assets.nebulizer,
   },
   {
     id: 5,
@@ -51,6 +56,7 @@ const posts = [
     date: 'Apr 2, 2025',
     readTime: '8 min read',
     featured: false,
+    image:assets.dualChannelTens,
   },
   {
     id: 6,
@@ -61,6 +67,7 @@ const posts = [
     date: 'Mar 20, 2025',
     readTime: '5 min read',
     featured: false,
+    image:assets.digitalThermo,
   },
 ]
 
@@ -95,7 +102,7 @@ export default function Blog() {
         </div>
         <div className="relative max-w-3xl mx-auto px-4 text-center space-y-4">
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-cyan-400 text-xs font-semibold uppercase tracking-widest">
-            MediKart Blog
+            Medics Blog
           </span>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-white" style={{ fontFamily: 'Outfit, sans-serif' }}>
             Health Guides &{' '}

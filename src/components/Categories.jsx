@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from 'react'
+import { assets } from '../assets/asset'
 
 // ── IMAGE SLOTS ───────────────────────────────────────────────────────────────
 // Each category has image: null  — import from assets.js and pass here
@@ -6,16 +7,16 @@ import { useState, useRef, useEffect } from 'react'
 // ─────────────────────────────────────────────────────────────────────────────
 
 const categories = [
-  { title: 'BP Monitors',       count: '6 products',  color: 'from-cyan-400 to-sky-500',    bg: 'bg-cyan-50',    image: null },
-  { title: 'Glucometers',       count: '5 products',  color: 'from-teal-400 to-cyan-500',   bg: 'bg-teal-50',    image: null },
-  { title: 'Stethoscopes',      count: '4 products',  color: 'from-sky-400 to-blue-500',    bg: 'bg-sky-50',     image: null },
-  { title: 'Thermometers',      count: '3 products',  color: 'from-indigo-400 to-sky-500',  bg: 'bg-indigo-50',  image: null },
-  { title: 'Pulse Oximeters',   count: '3 products',  color: 'from-cyan-300 to-teal-500',   bg: 'bg-cyan-50',    image: null },
-  { title: 'Nebulizers',        count: '3 products',  color: 'from-sky-500 to-cyan-600',    bg: 'bg-sky-50',     image: null },
+  { title: 'BP Monitors',       count: '6 products',  color: 'from-cyan-400 to-sky-500',    bg: 'bg-cyan-50',    image: assets.bpMachine },
+  { title: 'Glucometers',       count: '5 products',  color: 'from-teal-400 to-cyan-500',   bg: 'bg-teal-50',    image: assets.glucometer },
+  { title: 'Stethoscopes',      count: '4 products',  color: 'from-sky-400 to-blue-500',    bg: 'bg-sky-50',     image: assets.stethoscopeClassic },
+  { title: 'Thermometers',      count: '3 products',  color: 'from-indigo-400 to-sky-500',  bg: 'bg-indigo-50',  image: assets.infraredForeheadThermo },
+  { title: 'Pulse Oximeters',   count: '3 products',  color: 'from-cyan-300 to-teal-500',   bg: 'bg-cyan-50',    image: assets.pulseOximeter },
+  { title: 'Nebulizers',        count: '3 products',  color: 'from-sky-500 to-cyan-600',    bg: 'bg-sky-50',     image: assets.nebulizer },
   { title: 'Physio Equipment',  count: '7 products',  color: 'from-teal-500 to-sky-400',    bg: 'bg-teal-50',    image: null },
   { title: 'First Aid',         count: '4 products',  color: 'from-cyan-500 to-indigo-400', bg: 'bg-cyan-50',    image: null },
   { title: 'Supports & Braces', count: '5 products',  color: 'from-sky-400 to-cyan-500',    bg: 'bg-sky-50',     image: null },
-  { title: 'Weighing Scales',   count: '3 products',  color: 'from-teal-400 to-sky-500',    bg: 'bg-teal-50',    image: null },
+  { title: 'Weighing Scales',   count: '3 products',  color: 'from-teal-400 to-sky-500',    bg: 'bg-teal-50',    image: assets.digitalWeighingScale },
   { title: 'Surgical Tools',    count: '3 products',  color: 'from-cyan-400 to-teal-600',   bg: 'bg-cyan-50',    image: null },
   { title: 'Mobility Aids',     count: '3 products',  color: 'from-indigo-400 to-cyan-500', bg: 'bg-indigo-50',  image: null },
 ]

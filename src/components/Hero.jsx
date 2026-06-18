@@ -72,7 +72,7 @@ export default function Hero() {
                 Move Better
               </h1>
               <p className="text-lg text-slate-500 max-w-md leading-relaxed pt-2">
-                Professional-grade physiotherapy equipment delivered to your door. From resistance bands to TENS machines — everything you need for effective recovery.
+                Professional-grade physiotherapy & medical equipment delivered to your door. From resistance bands to TENS machines — everything you need for effective recovery.
               </p>
             </div>
 
